@@ -1,16 +1,11 @@
-## Hi there 👋
+💻Paulo Victor da Cunha Balthar  
+📍Saquarema, Rio de Janeiro - Brasil
+👨‍🎓 Estudante de Engenharia de Software 
+na Univassouras
+📚 Certificado em Python para análises
+(fundamentos e intermediário) e SQL para 
+análises pela Data Quântica.
+Sou apaixonado por tecnologia e Desenvolvimento 
+de Software. Buscando sempre aprimorar meus conhecimentos
+e Frameworks.
 
-<!--
-**paulogtl/paulogtl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
